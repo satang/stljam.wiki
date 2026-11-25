@@ -11,11 +11,11 @@ StlJam is a local browser workspace for reviewing 3D parts and assemblies with a
 
 ## Get started
 
-- [Download StlJam 0.1.0](https://github.com/satang/stljam-oss/releases/tag/v0.1.0)
-- [Quick start and gearbox demo](https://github.com/satang/stljam-oss#quick-start)
-- [Step-by-step user guide](https://github.com/satang/stljam-oss/blob/main/docs/guide.md)
-- [Connect Codex or Claude Code](https://github.com/satang/stljam-oss#connect-an-agent)
-- [Architecture and review lifecycle](https://github.com/satang/stljam-oss/blob/main/docs/architecture.md)
+- [Download the latest StlJam release](https://github.com/satang/stljam/releases/latest)
+- [Quick start and gearbox demo](https://github.com/satang/stljam#quick-start)
+- [Step-by-step user guide](https://github.com/satang/stljam/blob/main/docs/guide.md)
+- [Connect Codex or Claude Code](https://github.com/satang/stljam#connect-an-agent)
+- [Architecture and review lifecycle](https://github.com/satang/stljam/blob/main/docs/architecture.md)
 
 ## Origins and credits
 
