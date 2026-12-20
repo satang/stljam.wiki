@@ -1,5 +1,7 @@
 ## What is StlJam?
 
+[English](https://github.com/satang/stljam/blob/main/docs/guide.md) · [Español](https://github.com/satang/stljam/blob/main/docs/guide.es.md) · [Português (Brasil)](https://github.com/satang/stljam/blob/main/docs/guide.pt-BR.md) · [Français](https://github.com/satang/stljam/blob/main/docs/guide.fr.md) · [Deutsch](https://github.com/satang/stljam/blob/main/docs/guide.de.md) · [简体中文](https://github.com/satang/stljam/blob/main/docs/guide.zh-Hans.md)
+
 StlJam is a local browser workspace for reviewing 3D parts and assemblies with an AI coding agent. Open an STL, 3MF, or self-contained GLB to identify where a wall needs to be thicker, a cavity needs clearance, or two parts should fit together.
 
 ## How a review works
